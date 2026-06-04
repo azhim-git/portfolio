@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Azhim Ashadhullah M - Premium Editorial Photographer and Cinematographer. Creating timeless visual stories, short films, and high-fashion portraiture. Based in London.">
+    <title>Azhim Ashadhullah M | Photographer & Cinematographer</title>
+    <!-- Google Fonts: Cormorant Garamond (luxury serif) & Outfit (clean sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header" class="site-header">
+        <div class="header-container">
+            <a href="#" class="logo-link" id="nav-logo">
+                <span class="logo-text">AZHIM ASHADHULLAH M</span>
+            </a>
+            <nav class="navigation-menu" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#works" class="nav-link">Works</a></li>
+                    <li><a href="#about" class="nav-link">About & Journey</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary btn-book" id="cta-header-book">BOOK NOW</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">ELITE VISUAL STORIES</span>
+                    <h1 class="hero-title">AZHIM ASHADHULLAH M</h1>
+                    <h2 class="hero-profession">PHOTOGRAPHER & CINEMATOGRAPHER</h2>
+                    <p class="hero-description">
+                        Crafting timeless visual narratives, cinematic short films, and high-fashion editorial stills. Based in London and filming worldwide.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#works" class="btn btn-secondary" id="hero-cta-works">Explore Works</a>
+                        <a href="#contact" class="btn btn-primary" id="hero-cta-book">Secure a Session</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-frame">
+                        <img src="azhim_portrait.png" alt="Azhim Ashadhullah M - Photographer & Cinematographer holding a professional camera" class="hero-img" id="hero-profile-pic">
+                        <div class="frame-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Gallery Section -->
+        <section id="works" class="works-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">PORTFOLIO</span>
+                    <h2 class="section-title">SELECTED WORKS</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Gallery Filter Tabs -->
+                <div class="gallery-filters" id="gallery-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="cinematography">Cinematography</button>
+                    <button class="filter-tab" data-filter="portraits">Portraits & Fashion</button>
+                    <button class="filter-tab" data-filter="promos">Brand Promos</button>
+                </div>
+
+                <!-- Masonry Gallery Grid -->
+                <div class="gallery-grid" id="works-grid">
+                    
+                    <!-- Item 1: Cinematography Reel (Video) -->
+                    <div class="gallery-item width-2 height-2" data-category="cinematography" 
+                         data-media-type="video" 
+                         data-media-url="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c054e1896885062a2e67035f9aa07a8a&profile_id=165&oauth2_token_id=57447761"
+                         data-title="Cinematic Showreel 2024 - The Journey"
+                         data-desc="An artistic collection of cinematic drone vistas, high-contrast shorelines, and sweeping horizon sequences captured in 4K resolution.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1000" alt="Cinematic Showreel Thumbnail" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Cinematic Showreel 2024</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Portrait (Photo) -->
+                    <div class="gallery-item" data-category="portraits" 
+                         data-media-type="image" 
+                         data-media-url="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200"
+                         data-title="Misty Morning Editorial"
+                         data-desc="Studio fashion portraiture detailing structural contrast, delicate skin tones, and rich high-fashion shadows.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800" alt="Misty Morning Editorial Portrait" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">PORTRAITS & FASHION</span>
+                                    <h3 class="card-title">Misty Morning</h3>
+                                </div>
+                                <span class="view-btn-circle"><i class="fa-solid fa-expand"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Promo Video -->
+                    <div class="gallery-item" data-category="promos" 
+                         data-media-type="video" 
+                         data-media-url="https://player.vimeo.com/external/435674703.sd.mp4?s=6f41de31d1f1ef45aadba27db9a50bd9a572a6b9&profile_id=165&oauth2_token_id=57447761"
+                         data-title="Rugged Trail Narrative"
+                         data-desc="Dynamic close-ups and dramatic visual framing for active wear branding, emphasizing motion, gravel, and organic lighting.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=800" alt="Rugged Trail Video Thumbnail" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">BRAND PROMOS</span>
+                                    <h3 class="card-title">Rugged Trail</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Wedding / Portrait (Photo) -->
+                    <div class="gallery-item" data-category="portraits" 
+                         data-media-type="image" 
+                         data-media-url="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200"
+                         data-title="The Wedding Silhouette"
+                         data-desc="Editorial sunset bridal lighting framing pure elegance, emotion, and warm, golden memories.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800" alt="Ethereal Wedding Couple Portrait" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">PORTRAITS & FASHION</span>
+                                    <h3 class="card-title">Ethereal Wedding</h3>
+                                </div>
+                                <span class="view-btn-circle"><i class="fa-solid fa-expand"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Promo Video -->
+                    <div class="gallery-item" data-category="promos" 
+                         data-media-type="video" 
+                         data-media-url="https://player.vimeo.com/external/370331493.sd.mp4?s=d003b58b139265f29910d5403061483861fb16a1&profile_id=165&oauth2_token_id=57447761"
+                         data-title="Elevated Art Promo"
+                         data-desc="Slow-motion cinematography focusing on architectural shapes and urban interactions for an artsy lifestyle campaign.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800" alt="Elevated Art Video Thumbnail" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">BRAND PROMOS</span>
+                                    <h3 class="card-title">Elevated Art</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Portrait (Photo) -->
+                    <div class="gallery-item" data-category="portraits" 
+                         data-media-type="image" 
+                         data-media-url="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200"
+                         data-title="Fashion Forward"
+                         data-desc="High-concept studio fashion composition balancing deep contrasts, luxury angles, and texture.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800" alt="Fashion Forward Studio Shot" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">PORTRAITS & FASHION</span>
+                                    <h3 class="card-title">Fashion Forward</h3>
+                                </div>
+                                <span class="view-btn-circle"><i class="fa-solid fa-expand"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 7: Drone Cinematography (Photo) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="image" 
+                         data-media-url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?q=80&w=1200"
+                         data-title="Drone Shot - Coastline Symmetry"
+                         data-desc="Aerial cinematography print showcasing dramatic shoreline wave cycles and perfect oceanic geometry.">
+                        <div class="card-inner">
+                            <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?q=80&w=800" alt="Coastal Drone Shot" class="card-img">
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Drone Shot</h3>
+                                </div>
+                                <span class="view-btn-circle"><i class="fa-solid fa-expand"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Journey Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="about-grid">
+                    
+                    <!-- Bio & Journey Timeline -->
+                    <div class="about-narrative">
+                        <span class="section-subtitle">THE ARTIST</span>
+                        <h2 class="section-title">CREATIVE JOURNEY</h2>
+                        <div class="divider align-left"></div>
+                        <p class="about-bio">
+                            Every frame has a pulse. Currently a second-year creative visual producer, I blend hands-on cinematic direction with clean editorial layouts to craft commercial visual assets. Translating emotion through lenses, lighting, and pristine post-production techniques.
+                        </p>
+
+                        <!-- Experience Timeline -->
+                        <div class="experience-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2025 - Present</span>
+                                    <h3 class="timeline-title">Director of Photography</h3>
+                                    <h4 class="timeline-location">Independent Short Films</h4>
+                                    <p class="timeline-text">Leading visual conceptualization, custom camera movements, lighting direction, and coloring workflows on artistic short narrative scripts.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2024 - 2025</span>
+                                    <h3 class="timeline-title">Cinematic Film Intern</h3>
+                                    <h4 class="timeline-location">Production Houses</h4>
+                                    <p class="timeline-text">Assisting camera operators and gaffers on professional sets, managing equipment rigs, and streamlining operational timelines during filming.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2023 - 2024</span>
+                                    <h3 class="timeline-title">Freelance Visualist</h3>
+                                    <h4 class="timeline-location">Editorial & Commercial</h4>
+                                    <p class="timeline-text">Creating digital brand promo reels, event coverages, and high-contrast headshot portfolios for individuals and rising commercial labels.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Software & Creative Stack -->
+                    <div class="about-skills">
+                        <div class="skills-box">
+                            <h3 class="skills-title">THE CREATIVE SUITE</h3>
+                            <p class="skills-desc">Mastery of industry-standard tools to carry a project from raw sensor files to finalized, color-graded cinematic masterworks.</p>
+                            
+                            <div class="skill-list">
+                                <!-- Skill 1 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-circle-notch skill-icon"></i> DaVinci Resolve</span>
+                                        <span class="skill-level">Color Grading & Film Edit</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 92%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Skill 2 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-sliders skill-icon"></i> Adobe Premiere Pro</span>
+                                        <span class="skill-level">Creative Editing & Post-Flow</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 88%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Skill 3 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-aperture skill-icon"></i> Adobe Lightroom</span>
+                                        <span class="skill-level">Editorial Stills & Color Tuning</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 95%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Skill 4 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-paintbrush skill-icon"></i> Adobe Photoshop</span>
+                                        <span class="skill-level">Precision Retouching & Compositing</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="quote-card">
+                                <p class="quote-text">"Visual storytelling isn't just about high resolutions. It's about light, texture, and timing."</p>
+                                <span class="quote-author">— Azhim Ashadhullah M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">SERVICES</span>
+                    <h2 class="section-title">OFFERINGS & COLLABORATIONS</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="services-grid">
+                    
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <span class="service-num">01</span>
+                        <h3 class="service-title">CINEMA & VIDEO REELS</h3>
+                        <p class="service-desc">Complete digital video productions tailored for brands, musicians, and filmmakers.</p>
+                        <ul class="service-details">
+                            <li><i class="fa-solid fa-check check-icon"></i> Commercial & Short Film Camera Operations</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Professional DaVinci Color Grading</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Full Post-Production Editing</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting From</span>
+                            <span class="price-value">£4,500</span>
+                        </div>
+                        <a href="#contact" class="btn btn-secondary btn-full service-cta" data-service="Cinematography Production">INQUIRE NOW</a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card featured">
+                        <span class="service-num accent">02</span>
+                        <h3 class="service-title">EDITORIAL PORTRAITS</h3>
+                        <p class="service-desc">Editorial photography sessions styled to express unique personal aesthetics or studio concepts.</p>
+                        <ul class="service-details">
+                            <li><i class="fa-solid fa-check check-icon"></i> Creative Direction & Location Scouting</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Studio Lighting Setups</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> 15 High-End Retouched Master Photos</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting From</span>
+                            <span class="price-value">£3,200</span>
+                        </div>
+                        <a href="#contact" class="btn btn-primary btn-full service-cta" data-service="Editorial Portraits">INQUIRE NOW</a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <span class="service-num">03</span>
+                        <h3 class="service-title">BRAND CAMPAIGNS</h3>
+                        <p class="service-desc">Integrated visual content packages blending photo assets and video Reels for modern brand launches.</p>
+                        <ul class="service-details">
+                            <li><i class="fa-solid fa-check check-icon"></i> Custom Short-Form Social Reels</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Commercial Photography Stills</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Complete Campaign Delivery</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting From</span>
+                            <span class="price-value">£2,800</span>
+                        </div>
+                        <a href="#contact" class="btn btn-secondary btn-full service-cta" data-service="Brand Visual Campaign">INQUIRE NOW</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="contact-grid">
+                    
+                    <!-- Contact Left: Content -->
+                    <div class="contact-info">
+                        <span class="section-subtitle">CONNECT</span>
+                        <h2 class="section-title">START A PROJECT</h2>
+                        <div class="divider align-left"></div>
+                        <p class="contact-lead">
+                            Ready to transform your vision into an elite visual story? Tell us about your project scale and deadline. We typically reply within 24 hours.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <span class="method-icon"><i class="fa-regular fa-envelope"></i></span>
+                                <div class="method-content">
+                                    <span class="method-label">Direct Email</span>
+                                    <a href="mailto:hello@arthurelias.com" class="method-link">hello@arthurelias.com</a>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <span class="method-icon"><i class="fa-regular fa-compass"></i></span>
+                                <div class="method-content">
+                                    <span class="method-label">Studio Base</span>
+                                    <span class="method-value">London, UK (Filming Internationally)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://instagram.com" target="_blank" aria-label="Instagram Profile" class="social-circle"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://vimeo.com" target="_blank" aria-label="Vimeo Profile" class="social-circle"><i class="fa-brands fa-vimeo-v"></i></a>
+                            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn Profile" class="social-circle"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Right: Form -->
+                    <div class="contact-form-box">
+                        <form id="booking-inquiry-form" class="inquiry-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="form-name" class="form-label">YOUR NAME</label>
+                                    <input type="text" id="form-name" class="form-control" placeholder="e.g. John Smith" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email" class="form-label">YOUR EMAIL</label>
+                                    <input type="email" id="form-email" class="form-control" placeholder="e.g. john@example.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-service" class="form-label">SERVICE NEEDED</label>
+                                <div class="select-wrapper">
+                                    <select id="form-service" class="form-control select-control" required>
+                                        <option value="" disabled selected>Select a package...</option>
+                                        <option value="cinematography">Cinema & Video Reels</option>
+                                        <option value="portraits">Editorial Portraits</option>
+                                        <option value="campaign">Brand Visual Campaign</option>
+                                        <option value="other">Other Creative Collaboration</option>
+                                    </select>
+                                    <i class="fa-solid fa-chevron-down select-arrow"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message" class="form-label">YOUR CREATIVE VISION</label>
+                                <textarea id="form-message" class="form-control textarea-control" rows="5" placeholder="Share a few words about your filming goals, location ideas, or shoot timeline..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full btn-submit" id="form-submit-btn">
+                                <span class="btn-text">SEND INQUIRY</span>
+                                <i class="fa-solid fa-arrow-right-long btn-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-bottom text-center">
+            <p class="copyright-text">&copy; 2026 Azhim Ashadhullah Media. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Immersive Lightbox Modal Container -->
+    <div id="media-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close Lightbox">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        
+        <div class="lightbox-content-wrapper">
+            <!-- Dynamic Content (Image or Video) injected here -->
+            <div id="lightbox-media-container" class="lightbox-media-container"></div>
+            
+            <!-- Lightbox Metadata Description -->
+            <div class="lightbox-metadata">
+                <span class="lightbox-category" id="lightbox-meta-cat">PORTRAITS</span>
+                <h4 class="lightbox-title" id="lightbox-meta-title">The Masterworks</h4>
+                <p class="lightbox-desc" id="lightbox-meta-desc">Beautiful details of high-contrast photography.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Toast -->
+    <div id="success-toast" class="confirmation-toast" aria-hidden="true">
+        <div class="toast-body">
+            <span class="toast-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <div class="toast-text">
+                <h4 class="toast-title">Inquiry Sent Successfully</h4>
+                <p class="toast-desc">Thank you! Azhim will reach out to you shortly.</p>
+            </div>
+            <button class="toast-close" id="toast-close-btn" aria-label="Close notification"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+    <!-- App Interactive Script -->
+    <script src="app.js"></script>
+</body>
+</html>
