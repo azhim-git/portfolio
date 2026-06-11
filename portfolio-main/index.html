@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Azhim Ashadhullah M - Premium Editorial Photographer and Cinematographer. Creating timeless visual stories, short films, and high-fashion portraiture. Based in London.">
+    <title>Azhim Ashadhullah M | Photographer & Cinematographer</title>
+    <!-- Google Fonts: Cormorant Garamond (luxury serif) & Outfit (clean sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header" class="site-header">
+        <div class="header-container">
+            <a href="#" class="logo-link" id="nav-logo">
+                <span class="logo-text">AZHIM ASHADHULLAH M</span>
+            </a>
+            <nav class="navigation-menu" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#works" class="nav-link">Works</a></li>
+                    <li><a href="#about" class="nav-link">About & Journey</a></li>
+                    <li><a href="#albums" class="nav-link">Albums</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary btn-book" id="cta-header-book">BOOK NOW</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">ELITE VISUAL STORIES</span>
+                    <h1 class="hero-title">AZHIM ASHADHULLAH M</h1>
+                    <h2 class="hero-profession">PHOTOGRAPHER & CINEMATOGRAPHER</h2>
+                    <p class="hero-description">
+                        Crafting timeless visual narratives, cinematic short films, and high-fashion editorial stills. Based in London and filming worldwide.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#works" class="btn btn-secondary" id="hero-cta-works">Explore Works</a>
+                        <a href="#contact" class="btn btn-primary" id="hero-cta-book">Secure a Session</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-frame">
+                        <img src="photos/azhim_portrait.png" alt="Azhim Ashadhullah M Portrait" class="hero-img" id="hero-profile-pic" style="object-position: center 20%;">
+                        <div class="frame-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Gallery Section -->
+        <section id="works" class="works-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">PORTFOLIO</span>
+                    <h2 class="section-title">SELECTED WORKS</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Gallery Filter Tabs and Upload Work Button -->
+                <div class="gallery-filters-container">
+                    <div class="gallery-filters" id="gallery-tabs">
+                        <button class="filter-tab active" data-filter="all">All</button>
+                        <button class="filter-tab" data-filter="cinematography">Cinematography</button>
+                        <button class="filter-tab" data-filter="videography">Videography</button>
+                    </div>
+                    <button class="btn btn-secondary btn-upload-trigger" id="upload-modal-trigger">
+                        <i class="fa-solid fa-plus"></i> Upload New Work
+                    </button>
+                </div>
+
+                <!-- Masonry Gallery Grid -->
+                <div class="gallery-grid" id="works-grid">
+                    
+                    <!-- Item 0: Cinematic Series (Multi-photo Carousel) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/red_saree_narrative/saree_1.jpg,photos/red_saree_narrative/saree_2.jpg,photos/red_saree_narrative/saree_3.jpg,photos/red_saree_narrative/saree_4.jpg,photos/red_saree_narrative/saree_5.jpg,photos/red_saree_narrative/saree_6.jpg,photos/red_saree_narrative/saree_7.jpg,photos/red_saree_narrative/saree_8.jpg,photos/red_saree_narrative/saree_9.jpg,photos/red_saree_narrative/saree_10.jpg,photos/red_saree_narrative/saree_11.jpg,photos/red_saree_narrative/saree_12.jpg,photos/red_saree_narrative/saree_13.jpg,photos/red_saree_narrative/saree_14.jpg,photos/red_saree_narrative/saree_15.jpg"
+                         data-title="Red Saree Narrative"
+                         data-desc="A cinematic composition detailing warm tones, movement, and editorial character styling.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/red_saree_narrative/saree_1.jpg" alt="Red Saree Narrative - Scene 1" class="card-img active">
+                                <img src="photos/red_saree_narrative/saree_2.jpg" alt="Red Saree Narrative - Scene 2" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_3.jpg" alt="Red Saree Narrative - Scene 3" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_4.jpg" alt="Red Saree Narrative - Scene 4" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_5.jpg" alt="Red Saree Narrative - Scene 5" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_6.jpg" alt="Red Saree Narrative - Scene 6" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_7.jpg" alt="Red Saree Narrative - Scene 7" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_8.jpg" alt="Red Saree Narrative - Scene 8" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_9.jpg" alt="Red Saree Narrative - Scene 9" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_10.jpg" alt="Red Saree Narrative - Scene 10" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_11.jpg" alt="Red Saree Narrative - Scene 11" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_12.jpg" alt="Red Saree Narrative - Scene 12" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_13.jpg" alt="Red Saree Narrative - Scene 13" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_14.jpg" alt="Red Saree Narrative - Scene 14" class="card-img">
+                                <img src="photos/red_saree_narrative/saree_15.jpg" alt="Red Saree Narrative - Scene 15" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Red Saree Narrative</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 1: Cinematic Series (Neon Night Narrative) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/neon_night_narrative/couple_1.jpg,photos/neon_night_narrative/couple_2.jpg,photos/neon_night_narrative/couple_3.jpg,photos/neon_night_narrative/couple_4.jpg"
+                         data-title="Neon Night Narrative"
+                         data-desc="A night-time editorial capturing cinematic romance, neon flares, and urban shadows.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/neon_night_narrative/couple_1.jpg" alt="Neon Night Narrative - Scene 1" class="card-img active">
+                                <img src="photos/neon_night_narrative/couple_2.jpg" alt="Neon Night Narrative - Scene 2" class="card-img">
+                                <img src="photos/neon_night_narrative/couple_3.jpg" alt="Neon Night Narrative - Scene 3" class="card-img">
+                                <img src="photos/neon_night_narrative/couple_4.jpg" alt="Neon Night Narrative - Scene 4" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Neon Night Narrative</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2: Cinematic Series (Midnight Memories) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/midnight_memories/friend_1.jpg,photos/midnight_memories/friend_2.jpg,photos/midnight_memories/friend_3.jpg,photos/midnight_memories/friend_4.jpg,photos/midnight_memories/friend_5.jpg"
+                         data-title="Midnight Memories"
+                         data-desc="A candid street editorial documenting midnight conversations, authentic laughter, and neon city vibes among close friends.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/midnight_memories/friend_1.jpg" alt="Midnight Memories - Scene 1" class="card-img active">
+                                <img src="photos/midnight_memories/friend_2.jpg" alt="Midnight Memories - Scene 2" class="card-img">
+                                <img src="photos/midnight_memories/friend_3.jpg" alt="Midnight Memories - Scene 3" class="card-img">
+                                <img src="photos/midnight_memories/friend_4.jpg" alt="Midnight Memories - Scene 4" class="card-img">
+                                <img src="photos/midnight_memories/friend_5.jpg" alt="Midnight Memories - Scene 5" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Midnight Memories</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3: Cinematic Series (City Lights Narrative) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/city_lights_narrative/girl_1.jpg,photos/city_lights_narrative/girl_2.jpg,photos/city_lights_narrative/girl_3.jpg,photos/city_lights_narrative/girl_4.jpg,photos/city_lights_narrative/girl_5.jpg"
+                         data-title="City Lights Narrative"
+                         data-desc="An editorial night-portrait series highlighting warm street tones, floral highlights, and genuine moments under neon city signs.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/city_lights_narrative/girl_1.jpg" alt="City Lights Narrative - Scene 1" class="card-img active">
+                                <img src="photos/city_lights_narrative/girl_2.jpg" alt="City Lights Narrative - Scene 2" class="card-img">
+                                <img src="photos/city_lights_narrative/girl_3.jpg" alt="City Lights Narrative - Scene 3" class="card-img">
+                                <img src="photos/city_lights_narrative/girl_4.jpg" alt="City Lights Narrative - Scene 4" class="card-img">
+                                <img src="photos/city_lights_narrative/girl_5.jpg" alt="City Lights Narrative - Scene 5" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">City Lights Narrative</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4: Cinematic Series (Urban Neon Portrait) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/urban_neon_portrait/guy_1.jpg,photos/urban_neon_portrait/guy_2.jpg,photos/urban_neon_portrait/guy_3.jpg,photos/urban_neon_portrait/guy_4.jpg,photos/urban_neon_portrait/guy_5.jpg,photos/urban_neon_portrait/guy_6.jpg,photos/urban_neon_portrait/guy_7.jpg,photos/urban_neon_portrait/guy_8.jpg,photos/urban_neon_portrait/guy_9.jpg,photos/urban_neon_portrait/guy_10.jpg"
+                         data-title="Urban Neon Portrait"
+                         data-desc="An editorial night-portrait series highlighting warm golden tones, sharp shadows, and genuine expressions under the glow of neon signs.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/urban_neon_portrait/guy_1.jpg" alt="Urban Neon Portrait - Scene 1" class="card-img active">
+                                <img src="photos/urban_neon_portrait/guy_2.jpg" alt="Urban Neon Portrait - Scene 2" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_3.jpg" alt="Urban Neon Portrait - Scene 3" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_4.jpg" alt="Urban Neon Portrait - Scene 4" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_5.jpg" alt="Urban Neon Portrait - Scene 5" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_6.jpg" alt="Urban Neon Portrait - Scene 6" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_7.jpg" alt="Urban Neon Portrait - Scene 7" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_8.jpg" alt="Urban Neon Portrait - Scene 8" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_9.jpg" alt="Urban Neon Portrait - Scene 9" class="card-img">
+                                <img src="photos/urban_neon_portrait/guy_10.jpg" alt="Urban Neon Portrait - Scene 10" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Urban Neon Portrait</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 5: Cinematic Series (Red Jeep Adventure) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/red_jeep_adventure/jeep_1.jpg,photos/red_jeep_adventure/jeep_2.jpg,photos/red_jeep_adventure/jeep_3.jpg,photos/red_jeep_adventure/jeep_4.jpg,photos/red_jeep_adventure/jeep_5.jpg,photos/red_jeep_adventure/jeep_6.jpg,photos/red_jeep_adventure/jeep_7.jpg,photos/red_jeep_adventure/jeep_8.jpg,photos/red_jeep_adventure/jeep_9.jpg,photos/red_jeep_adventure/jeep_10.jpg,photos/red_jeep_adventure/jeep_11.jpg,photos/red_jeep_adventure/jeep_12.jpg,photos/red_jeep_adventure/jeep_13.jpg,photos/red_jeep_adventure/jeep_14.jpg,photos/red_jeep_adventure/jeep_15.jpg,photos/red_jeep_adventure/jeep_16.jpg,photos/red_jeep_adventure/jeep_17.jpg,photos/red_jeep_adventure/jeep_18.jpg,photos/red_jeep_adventure/jeep_19.jpg"
+                         data-title="Red Jeep Adventure"
+                         data-desc="A bright cinematic series featuring outdoor portraiture, rustic automotive aesthetics, and vibrant daytime styling.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/red_jeep_adventure/jeep_1.jpg" alt="Red Jeep Adventure - Scene 1" class="card-img active">
+                                <img src="photos/red_jeep_adventure/jeep_2.jpg" alt="Red Jeep Adventure - Scene 2" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_3.jpg" alt="Red Jeep Adventure - Scene 3" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_4.jpg" alt="Red Jeep Adventure - Scene 4" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_5.jpg" alt="Red Jeep Adventure - Scene 5" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_6.jpg" alt="Red Jeep Adventure - Scene 6" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_7.jpg" alt="Red Jeep Adventure - Scene 7" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_8.jpg" alt="Red Jeep Adventure - Scene 8" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_9.jpg" alt="Red Jeep Adventure - Scene 9" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_10.jpg" alt="Red Jeep Adventure - Scene 10" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_11.jpg" alt="Red Jeep Adventure - Scene 11" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_12.jpg" alt="Red Jeep Adventure - Scene 12" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_13.jpg" alt="Red Jeep Adventure - Scene 13" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_14.jpg" alt="Red Jeep Adventure - Scene 14" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_15.jpg" alt="Red Jeep Adventure - Scene 15" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_16.jpg" alt="Red Jeep Adventure - Scene 16" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_17.jpg" alt="Red Jeep Adventure - Scene 17" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_18.jpg" alt="Red Jeep Adventure - Scene 18" class="card-img">
+                                <img src="photos/red_jeep_adventure/jeep_19.jpg" alt="Red Jeep Adventure - Scene 19" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Red Jeep Adventure</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/aarell_cafe.mp4"
+                         data-title="Aarell Cafe Jayanagar"
+                         data-desc="A premium cafe promo capturing cozy vibes, coffee styling, and warm, inviting aesthetics in Jayanagar, Bengaluru.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/aarell_cafe.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Aarell Cafe</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/sports_univ.mp4"
+                         data-title="Road to the Dream - Sports Promo"
+                         data-desc="“War on the field, respect beyond it. Only the strong prevail.” A high-energy athletic video feature for Jain University.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/sports_univ.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Road to the Dream</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/sports_forum.mp4"
+                         data-title="The Sports Forum"
+                         data-desc="Registrations are now open! Join the Sports Forum — where the real game begins.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/sports_forum.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">The Sports Forum</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/carrom_pegasus.mp4"
+                         data-title="Carrom Pegasus Cup 26"
+                         data-desc="A premium carrom tournament promo highlighting precision, concentration, and competitive spirit.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/carrom_pegasus.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Pegasus Carrom Cup</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/pegasus_24_25.mp4"
+                         data-title="Pegasus 24-25"
+                         data-desc="Speed, strength, and spirit — it’s time to rise! Capturing the intense drive and crowning moments of the games.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/pegasus_24_25.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Pegasus 24-25</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 7: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/table_tennis.mp4"
+                         data-title="Table Tennis Showdown"
+                         data-desc="Speed, precision, and epic smashes await! Gear up for an intense table tennis showdown at Pegasus.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/table_tennis.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Table Tennis Showdown</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 8: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/day3_pegasus.mp4"
+                         data-title="Pegasus Day 3 Highlights"
+                         data-desc="Day 3 - Pegasus 24-25. Carrom and Badminton brought intense battles, precision shots, and unstoppable energy.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/day3_pegasus.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Pegasus Day 3</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 9: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/chess_pegasus.mp4"
+                         data-title="Chess Pegasus Cup 2026"
+                         data-desc="Chess Pegasus Cup 2026. A battle of minds, strategic planning, and checkmate drama at Jain University.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/chess_pegasus.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Chess Pegasus Cup</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 10: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/couple_reels.mp4"
+                         data-title="Koramangala Romance - Couple Shoot"
+                         data-desc="A beautiful love story narrative set in Koramangala, Bengaluru, capturing intimate couple moments and sweet reels. For bookings DM.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/couple_reels.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Koramangala Romance</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 11: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/soft_skies.mp4"
+                         data-title="Soft Skies & Nature Vibes"
+                         data-desc="Soft skies, quiet roads, and a heart at peace. A soothing aesthetic nature reel capturing tranquil visual landscapes.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/soft_skies.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Soft Skies & Nature</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 12: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/traditional_look.mp4"
+                         data-title="Traditional Look - Ethnic Vibes"
+                         data-desc="Traditional look and ethnic vibes portrait shoot. Beautifully detailed cinematic portrait photography customized by @hafsaaddotcom.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/traditional_look.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Traditional Look</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 13: Videography (Video) -->
+                    <div class="gallery-item" data-category="videography" 
+                         data-media-type="video" 
+                         data-media-url="videos/saree_tradition.mp4"
+                         data-title="Tradition Framed with Grace"
+                         data-desc="Tradition framed with grace ✨📸. A stunning traditional saree look and portrait photography showcase, filmed on Lumix S5IIX.">
+                        <div class="card-inner">
+                            <video autoplay muted loop playsinline class="card-img">
+                                <source src="videos/saree_tradition.mp4" type="video/mp4">
+                            </video>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">VIDEOGRAPHY</span>
+                                    <h3 class="card-title">Tradition & Grace</h3>
+                                </div>
+                                <span class="play-btn-circle"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Item 7: Cinematic Series (Neon Nights Henley) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/neon_nights_henley/henley_1.jpg,photos/neon_nights_henley/henley_2.jpg,photos/neon_nights_henley/henley_3.jpg,photos/neon_nights_henley/henley_4.jpg"
+                         data-title="Neon Nights Henley"
+                         data-desc="A premium nighttime editorial series capturing warm neon glows, modern casual styling, and expressive portraiture.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/neon_nights_henley/henley_1.jpg" alt="Neon Nights Henley - Scene 1" class="card-img active">
+                                <img src="photos/neon_nights_henley/henley_2.jpg" alt="Neon Nights Henley - Scene 2" class="card-img">
+                                <img src="photos/neon_nights_henley/henley_3.jpg" alt="Neon Nights Henley - Scene 3" class="card-img">
+                                <img src="photos/neon_nights_henley/henley_4.jpg" alt="Neon Nights Henley - Scene 4" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Neon Nights Henley</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 8: Cinematic Series (Midnight Shadows) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/midnight_shadows/girl_black_1.jpg,photos/midnight_shadows/girl_black_2.jpg,photos/midnight_shadows/girl_black_3.jpg,photos/midnight_shadows/girl_black_4.jpg,photos/midnight_shadows/girl_black_5.jpg,photos/midnight_shadows/girl_black_6.jpg,photos/midnight_shadows/girl_black_7.jpg"
+                         data-title="Midnight Shadows"
+                         data-desc="An editorial night walk series balancing high-contrast shadows, soft city bokeh, and expressive character portraiture.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/midnight_shadows/girl_black_1.jpg" alt="Midnight Shadows - Scene 1" class="card-img active">
+                                <img src="photos/midnight_shadows/girl_black_2.jpg" alt="Midnight Shadows - Scene 2" class="card-img">
+                                <img src="photos/midnight_shadows/girl_black_3.jpg" alt="Midnight Shadows - Scene 3" class="card-img">
+                                <img src="photos/midnight_shadows/girl_black_4.jpg" alt="Midnight Shadows - Scene 4" class="card-img">
+                                <img src="photos/midnight_shadows/girl_black_5.jpg" alt="Midnight Shadows - Scene 5" class="card-img">
+                                <img src="photos/midnight_shadows/girl_black_6.jpg" alt="Midnight Shadows - Scene 6" class="card-img">
+                                <img src="photos/midnight_shadows/girl_black_7.jpg" alt="Midnight Shadows - Scene 7" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Midnight Shadows</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 9: Cinematic Series (Post-Wedding Editorial) -->
+                    <div class="gallery-item" data-category="cinematography" 
+                         data-media-type="carousel" 
+                         data-media-urls="photos/post_wedding_love_story/post_wedding_1.jpg,photos/post_wedding_love_story/post_wedding_2.jpg,photos/post_wedding_love_story/post_wedding_3.jpg,photos/post_wedding_love_story/post_wedding_4.jpg,photos/post_wedding_love_story/post_wedding_5.jpg,photos/post_wedding_love_story/post_wedding_6.jpg,photos/post_wedding_love_story/post_wedding_7.jpg,photos/post_wedding_love_story/post_wedding_8.jpg,photos/post_wedding_love_story/post_wedding_9.jpg,photos/post_wedding_love_story/post_wedding_10.jpg,photos/post_wedding_love_story/post_wedding_11.jpg,photos/post_wedding_love_story/post_wedding_12.jpg,photos/post_wedding_love_story/post_wedding_13.jpg,photos/post_wedding_love_story/post_wedding_14.jpg,photos/post_wedding_love_story/post_wedding_15.jpg,photos/post_wedding_love_story/post_wedding_16.jpg,photos/post_wedding_love_story/post_wedding_17.jpg,photos/post_wedding_love_story/post_wedding_18.jpg,photos/post_wedding_love_story/post_wedding_19.jpg"
+                         data-title="Post-Wedding Love Story"
+                         data-desc="A warm post-wedding photoshoot capturing sweet, intimate moments, rustic brick backdrops, and timeless romance.">
+                        <div class="card-inner">
+                            <div class="card-carousel-slides">
+                                <img src="photos/post_wedding_love_story/post_wedding_1.jpg" alt="Post-Wedding Love Story - Scene 1" class="card-img active">
+                                <img src="photos/post_wedding_love_story/post_wedding_2.jpg" alt="Post-Wedding Love Story - Scene 2" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_3.jpg" alt="Post-Wedding Love Story - Scene 3" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_4.jpg" alt="Post-Wedding Love Story - Scene 4" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_5.jpg" alt="Post-Wedding Love Story - Scene 5" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_6.jpg" alt="Post-Wedding Love Story - Scene 6" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_7.jpg" alt="Post-Wedding Love Story - Scene 7" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_8.jpg" alt="Post-Wedding Love Story - Scene 8" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_9.jpg" alt="Post-Wedding Love Story - Scene 9" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_10.jpg" alt="Post-Wedding Love Story - Scene 10" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_11.jpg" alt="Post-Wedding Love Story - Scene 11" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_12.jpg" alt="Post-Wedding Love Story - Scene 12" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_13.jpg" alt="Post-Wedding Love Story - Scene 13" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_14.jpg" alt="Post-Wedding Love Story - Scene 14" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_15.jpg" alt="Post-Wedding Love Story - Scene 15" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_16.jpg" alt="Post-Wedding Love Story - Scene 16" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_17.jpg" alt="Post-Wedding Love Story - Scene 17" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_18.jpg" alt="Post-Wedding Love Story - Scene 18" class="card-img">
+                                <img src="photos/post_wedding_love_story/post_wedding_19.jpg" alt="Post-Wedding Love Story - Scene 19" class="card-img">
+                            </div>
+                            <div class="card-carousel-nav">
+                                <span class="nav-dot active"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                                <span class="nav-dot"></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="card-meta">
+                                    <span class="card-category">CINEMATOGRAPHY</span>
+                                    <h3 class="card-title">Post-Wedding Love Story</h3>
+                                </div>
+                                <span class="view-btn-circle" title="View Series"><i class="fa-solid fa-images"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Journey Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="about-grid">
+                    
+
+                    
+                    <!-- Bio & Journey Timeline -->
+                    <div class="about-narrative">
+                        <span class="section-subtitle">THE ARTIST</span>
+                        <h2 class="section-title">CREATIVE JOURNEY</h2>
+                        <div class="divider align-left"></div>
+                        <p class="about-bio">
+                            Every frame has a pulse. Currently a second-year creative visual producer, I blend hands-on cinematic direction with clean editorial layouts to craft commercial visual assets. Translating emotion through lenses, lighting, and pristine post-production techniques.
+                        </p>
+
+                        <!-- Experience Timeline -->
+                        <div class="experience-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2025 - Present</span>
+                                    <h3 class="timeline-title">Director of Photography</h3>
+                                    <h4 class="timeline-location">Independent Short Films</h4>
+                                    <p class="timeline-text">Leading visual conceptualization, custom camera movements, lighting direction, and coloring workflows on artistic short narrative scripts.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2024 - 2025</span>
+                                    <h3 class="timeline-title">Cinematic Film Intern</h3>
+                                    <h4 class="timeline-location">Production Houses</h4>
+                                    <p class="timeline-text">Assisting camera operators and gaffers on professional sets, managing equipment rigs, and streamlining operational timelines during filming.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2023 - 2024</span>
+                                    <h3 class="timeline-title">Freelance Visualist</h3>
+                                    <h4 class="timeline-location">Editorial & Commercial</h4>
+                                    <p class="timeline-text">Creating digital brand promo reels, event coverages, and high-contrast headshot portfolios for individuals and rising commercial labels.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Software & Creative Stack -->
+                    <div class="about-skills">
+                        <div class="skills-box">
+                            <h3 class="skills-title">THE CREATIVE SUITE</h3>
+                            <p class="skills-desc">Mastery of industry-standard tools to carry a project from raw sensor files to finalized, color-graded cinematic masterworks.</p>
+                            
+                            <div class="skill-list">
+                                <!-- Skill 1 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-circle-notch skill-icon"></i> DaVinci Resolve</span>
+                                        <span class="skill-level">Color Grading & Film Edit</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 92%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Skill 2 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-sliders skill-icon"></i> Adobe Premiere Pro</span>
+                                        <span class="skill-level">Creative Editing & Post-Flow</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 88%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Skill 3 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-aperture skill-icon"></i> Adobe Lightroom</span>
+                                        <span class="skill-level">Editorial Stills & Color Tuning</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 95%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Skill 4 -->
+                                <div class="skill-item">
+                                    <div class="skill-meta">
+                                        <span class="skill-name"><i class="fa-solid fa-paintbrush skill-icon"></i> Adobe Photoshop</span>
+                                        <span class="skill-level">Precision Retouching & Compositing</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="quote-card">
+                                <p class="quote-text">"Visual storytelling isn't just about high resolutions. It's about light, texture, and timing."</p>
+                                <span class="quote-author">— Azhim Ashadhullah M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Album Packages Section -->
+        <section id="albums" class="albums-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">PRINTED MEMORIES</span>
+                    <h2 class="section-title">SHUTTER TIME ALBUMS</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="albums-grid">
+                    <!-- Package 1 -->
+                    <div class="album-card">
+                        <div class="album-card-header">
+                            <span class="album-badge">Premium Large</span>
+                            <h3 class="album-title">A3 Size Album</h3>
+                            <p class="album-desc">Ideal for wedding events and grand portfolios with sprawling panoramic spreads.</p>
+                        </div>
+                        <div class="album-price-options">
+                            <div class="price-option">
+                                <span class="option-photos">100 Photos</span>
+                                <span class="option-price">₹4,999</span>
+                            </div>
+                            <div class="price-option">
+                                <span class="option-photos">150 Photos</span>
+                                <span class="option-price">₹5,999</span>
+                            </div>
+                        </div>
+                        <ul class="album-features">
+                            <li><i class="fa-solid fa-circle-check"></i> High-End Page Design</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Professional Color Correction</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Premium Matte/Glossy Sheets</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary btn-full album-cta" data-package="A3 Size Album">Reserve Design Slot</a>
+                    </div>
+
+                    <!-- Package 2 -->
+                    <div class="album-card featured">
+                        <div class="album-card-header">
+                            <span class="album-badge">Most Popular</span>
+                            <h3 class="album-title">A4 Size Album</h3>
+                            <p class="album-desc">Perfect size for portraits, family chronicles, and cafe/fashion lookbooks.</p>
+                        </div>
+                        <div class="album-price-options">
+                            <div class="price-option">
+                                <span class="option-photos">75 Photos</span>
+                                <span class="option-price">₹3,499</span>
+                            </div>
+                            <div class="price-option">
+                                <span class="option-photos">100 Photos</span>
+                                <span class="option-price">₹4,299</span>
+                            </div>
+                        </div>
+                        <ul class="album-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Bespoke Lay-flat Binding</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Editorial Page Arrangement</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Lustre Finish Protection</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary btn-full album-cta" data-package="A4 Size Album">Reserve Design Slot</a>
+                    </div>
+
+                    <!-- Package 3 -->
+                    <div class="album-card">
+                        <div class="album-card-header">
+                            <span class="album-badge">Grand Exhibition</span>
+                            <h3 class="album-title">18×24 Inch Album</h3>
+                            <p class="album-desc">Extra-large museum grade landscape album for cinematic visual showcase.</p>
+                        </div>
+                        <div class="album-price-options">
+                            <div class="price-option">
+                                <span class="option-photos">150 Photos</span>
+                                <span class="option-price">₹6,999</span>
+                            </div>
+                        </div>
+                        <ul class="album-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Ultra-HD Photographic Printing</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Thick Non-Tearable Pages</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Deluxe Hardcover Case</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary btn-full album-cta" data-package="18x24 Inch Album">Reserve Design Slot</a>
+                    </div>
+
+                    <!-- Package 4 -->
+                    <div class="album-card">
+                        <div class="album-card-header">
+                            <span class="album-badge">Panoramic Portrait</span>
+                            <h3 class="album-title">8×24 Inch Album</h3>
+                            <p class="album-desc">Stylish modern landscape aspect ratio, highly recommended for couple shoots.</p>
+                        </div>
+                        <div class="album-price-options">
+                            <div class="price-option">
+                                <span class="option-photos">125 Photos</span>
+                                <span class="option-price">₹4,799</span>
+                            </div>
+                        </div>
+                        <ul class="album-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Seamless Panoramic Layouts</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Custom Leatherette Covers</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Spill & Dust Proof Coating</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary btn-full album-cta" data-package="8x24 Inch Album">Reserve Design Slot</a>
+                    </div>
+                </div>
+
+                <!-- Album Meta Info (Duration, Payment, Discount) -->
+                <div class="album-meta-box">
+                    <div class="meta-item">
+                        <i class="fa-regular fa-clock meta-icon"></i>
+                        <div>
+                            <h4 class="meta-title">Delivery Duration</h4>
+                            <p class="meta-text">Designing & making process is fully customized. Delivered to your doorstep within 5 days based on location.</p>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fa-regular fa-credit-card meta-icon"></i>
+                        <div>
+                            <h4 class="meta-title">Payment Terms</h4>
+                            <p class="meta-text">Secure online payment methods supported. Please note that Cash on Delivery (COD) is not available.</p>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fa-solid fa-tags meta-icon"></i>
+                        <div>
+                            <h4 class="meta-title">Customizations & Offers</h4>
+                            <p class="meta-text">Prices may vary slightly based on paper choice & custom cover options. Limited bookings secure special discount pricing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="contact-grid">
+                    
+                    <!-- Contact Left: Content -->
+                    <div class="contact-info">
+                        <span class="section-subtitle">CONNECT</span>
+                        <h2 class="section-title">START A PROJECT</h2>
+                        <div class="divider align-left"></div>
+                        <p class="contact-lead">
+                            Ready to transform your vision into an elite visual story? Tell us about your project scale and deadline. We typically reply within 24 hours.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <span class="method-icon"><i class="fa-regular fa-envelope"></i></span>
+                                <div class="method-content">
+                                    <span class="method-label">Direct Email</span>
+                                    <a href="mailto:azhimashadullah5@gmail.com" class="method-link">azhimashadullah5@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <span class="method-icon"><i class="fa-solid fa-phone"></i></span>
+                                <div class="method-content">
+                                    <span class="method-label">Phone Number</span>
+                                    <a href="tel:+916379983681" class="method-link">+91 6379983681</a>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <span class="method-icon"><i class="fa-regular fa-compass"></i></span>
+                                <div class="method-content">
+                                    <span class="method-label">Studio Base</span>
+                                    <span class="method-value">Bengaluru, India (Filming Internationally)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://www.instagram.com/azim_ashad_/" target="_blank" aria-label="Instagram Profile" class="social-circle"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://vimeo.com" target="_blank" aria-label="Vimeo Profile" class="social-circle"><i class="fa-brands fa-vimeo-v"></i></a>
+                            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn Profile" class="social-circle"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Right: Form -->
+                    <div class="contact-form-box">
+                        <form id="booking-inquiry-form" class="inquiry-form" action="https://formsubmit.co/azhimashadullah5@gmail.com" method="POST">
+                            <input type="hidden" name="_subject" value="New Portfolio Inquiry!">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="form-name" class="form-label">YOUR NAME</label>
+                                    <input type="text" id="form-name" name="name" class="form-control" placeholder="e.g. John Smith" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email" class="form-label">YOUR EMAIL</label>
+                                    <input type="email" id="form-email" name="email" class="form-control" placeholder="e.g. john@example.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-service" class="form-label">SERVICE NEEDED</label>
+                                <div class="select-wrapper">
+                                    <select id="form-service" name="service" class="form-control select-control" required>
+                                        <option value="" disabled selected>Select a service...</option>
+                                        <option value="shoot">Cinematography / Videography Shoot</option>
+                                        <option value="album">Premium Album Package</option>
+                                        <option value="other">Other Creative Collaboration</option>
+                                    </select>
+                                    <i class="fa-solid fa-chevron-down select-arrow"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message" class="form-label">YOUR CREATIVE VISION</label>
+                                <textarea id="form-message" name="message" class="form-control textarea-control" rows="5" placeholder="Share a few words about your filming goals, location ideas, or shoot timeline..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full btn-submit" id="form-submit-btn">
+                                <span class="btn-text">SEND INQUIRY</span>
+                                <i class="fa-solid fa-arrow-right-long btn-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-bottom text-center">
+            <p class="copyright-text">&copy; 2026 Azhim Ashadhullah Media. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Immersive Lightbox Modal Container -->
+    <div id="media-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close Lightbox">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        
+        <div class="lightbox-content-wrapper">
+            <!-- Dynamic Content (Image or Video) injected here -->
+            <div id="lightbox-media-container" class="lightbox-media-container"></div>
+            
+            <!-- Lightbox Metadata Description -->
+            <div class="lightbox-metadata">
+                <span class="lightbox-category" id="lightbox-meta-cat">PORTRAITS</span>
+                <h4 class="lightbox-title" id="lightbox-meta-title">The Masterworks</h4>
+                <p class="lightbox-desc" id="lightbox-meta-desc">Beautiful details of high-contrast photography.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Immersive Upload Work Modal -->
+    <div id="upload-work-modal" class="upload-modal" aria-hidden="true" role="dialog">
+        <button class="upload-modal-close" id="upload-modal-close-btn" aria-label="Close Upload Modal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="upload-modal-content-wrapper">
+            <div class="upload-modal-box">
+                <h3 class="upload-modal-title">UPLOAD NEW WORK</h3>
+                <p class="upload-modal-desc">Fill in the details to dynamically display your work in the portfolio grid.</p>
+                <form id="upload-work-form" class="upload-form">
+                    <div class="form-group">
+                        <label for="upload-title" class="form-label">WORK TITLE</label>
+                        <input type="text" id="upload-title" class="form-control" placeholder="e.g. Desert Sands Editorial" required>
+                    </div>
+                    
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="upload-category" class="form-label">CATEGORY</label>
+                            <div class="select-wrapper">
+                                <select id="upload-category" class="form-control select-control" required>
+                                    <option value="" disabled selected>Select category...</option>
+                                    <option value="cinematography">Cinematography</option>
+                                    <option value="videography">Videography</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down select-arrow"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="upload-media-type" class="form-label">MEDIA TYPE</label>
+                            <div class="select-wrapper">
+                                <select id="upload-media-type" class="form-control select-control" required>
+                                    <option value="image" selected>Image File</option>
+                                    <option value="video">Video URL (Vimeo/Direct link)</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down select-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- File Selector (For images) -->
+                    <div class="form-group" id="file-upload-group">
+                        <label for="upload-file" class="form-label">CHOOSE IMAGE FILE</label>
+                        <input type="file" id="upload-file" class="form-control" accept="image/*" required>
+                    </div>
+
+                    <!-- Media URL (For videos or external images) -->
+                    <div class="form-group" id="url-upload-group" style="display: none;">
+                        <label for="upload-url" class="form-label">VIDEO MP4 / EMBED URL</label>
+                        <input type="url" id="upload-url" class="form-control" placeholder="e.g. https://player.vimeo.com/external/...mp4">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="upload-desc" class="form-label">SHORT DESCRIPTION</label>
+                        <textarea id="upload-desc" class="form-control textarea-control" rows="3" placeholder="Describe the concept, location, gear, or artistic vision..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full btn-submit" id="upload-submit-btn">
+                        <span class="btn-text">ADD TO PORTFOLIO</span>
+                        <i class="fa-solid fa-cloud-arrow-up btn-icon"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Toast -->
+    <div id="success-toast" class="confirmation-toast" aria-hidden="true">
+        <div class="toast-body">
+            <span class="toast-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <div class="toast-text">
+                <h4 class="toast-title">Inquiry Sent Successfully</h4>
+                <p class="toast-desc">Thank you! Azhim will reach out to you shortly.</p>
+            </div>
+            <button class="toast-close" id="toast-close-btn" aria-label="Close notification"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+    <!-- App Interactive Script -->
+    <script src="app.js"></script>
+</body>
+</html>

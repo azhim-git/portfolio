@@ -1,0 +1,14 @@
+{
+  "name": "cinematic-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Premium editorial photography and cinematography portfolio",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
