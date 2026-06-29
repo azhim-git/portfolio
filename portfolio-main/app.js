@@ -423,8 +423,8 @@ document.addEventListener('DOMContentLoaded', () => {
     animScrollElements.forEach(el => {
         // Pre-configure initial transition styles programmatically
         el.style.opacity = '0';
-        el.style.transform = 'translateY(25px)';
-        el.style.transition = 'opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+        el.style.transform = 'translateY(15px)';
+        el.style.transition = 'opacity 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
         
         scrollObserver.observe(el);
     });
@@ -548,7 +548,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         itemDiv.innerHTML = `
             <div class="card-inner">
-                <img src="${work.mediaType === 'video' ? 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800' : work.mediaUrl}" alt="${work.title}" class="card-img">
+                <img loading="lazy" src="${work.mediaType === 'video' ? 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800' : work.mediaUrl}" alt="${work.title}" class="card-img">
                 <span class="delete-btn-circle" title="Delete work"><i class="fa-solid fa-trash"></i></span>
                 <div class="card-overlay">
                     <div class="card-meta">
@@ -731,8 +731,55 @@ document.addEventListener('DOMContentLoaded', () => {
         }, true);
     };
 
+    /* ==========================================================================
+       GRID VIDEO PERFORMANCE ENGINE
+       ========================================================================== */
+    const setupVideoPerformance = () => {
+        const worksGrid = document.getElementById('works-grid');
+        if (!worksGrid) return;
+
+        // Play/pause on hover (Desktop)
+        worksGrid.addEventListener('mouseenter', (e) => {
+            const item = e.target.closest('.gallery-item[data-media-type="video"]');
+            if (!item) return;
+            const video = item.querySelector('video');
+            if (video) {
+                video.preload = 'auto';
+                video.play().catch(err => {});
+            }
+        }, true);
+
+        worksGrid.addEventListener('mouseleave', (e) => {
+            const item = e.target.closest('.gallery-item[data-media-type="video"]');
+            if (!item) return;
+            const video = item.querySelector('video');
+            if (video) {
+                video.pause();
+                video.currentTime = 0;
+            }
+        }, true);
+
+        // IntersectionObserver (Mobile fallback & offscreen safety)
+        const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                const video = entry.target;
+                if (!entry.isIntersecting) {
+                    video.pause();
+                }
+            });
+        }, { threshold: 0.1 });
+
+        const videos = document.querySelectorAll('.gallery-grid video');
+        videos.forEach(video => {
+            videoObserver.observe(video);
+        });
+    };
+
     // Initialize carousels
     setupCardCarousels();
+
+    // Initialize video performance features
+    setupVideoPerformance();
 
     // Initialize custom works
     loadCustomWorks();
